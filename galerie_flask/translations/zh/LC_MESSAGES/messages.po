@@ -483,8 +483,12 @@ msgid "Page size"
 msgstr "每页大小"
 
 #: galerie_flask/pages/settings/settings.html:68
-msgid "Initial Page size"
+msgid "Initial page size"
 msgstr "初始每页大小"
+
+#: galerie_flask/pages/settings/settings.html
+msgid "Max dead feed reason check"
+msgstr "失效订阅源原因检查上限"
 
 #: galerie_flask/pages/settings/settings.html:83
 msgid "Logged in as: "

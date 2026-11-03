@@ -1,7 +1,8 @@
-from flask import Blueprint, render_template, g
+from flask import Blueprint, render_template, g, request
 from flask_babel import _
 from galerie.twitter import is_nitter_url, extract_twitter_handle_from_nitter_feed_url, check_twitter_handle_status
 from galerie_flask.pages_blueprint import catches_exceptions, requires_auth
+from galerie_flask.utils import DEFAULT_MAX_DEAD_FEED_REASON_CHECK
 
 
 feed_maintenance_bp = Blueprint('feed_maintenance', __name__, template_folder='.')
@@ -15,7 +16,9 @@ def feed_maintenance_page():
     dead_feeds = list(filter(lambda f: f.error, feeds))
     dead_feeds.sort(key=lambda f: f.url)
 
-    if len(dead_feeds) > 10:
+    max_dead_feed_reason_check = int(request.cookies.get('max_dead_feed_reason_check', DEFAULT_MAX_DEAD_FEED_REASON_CHECK))
+
+    if len(dead_feeds) > max_dead_feed_reason_check:
         return render_template(
             'feed_maintenance.html',
             dead_feeds_by_reason=None,
