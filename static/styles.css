@@ -56,7 +56,7 @@ input {
     }
 }
 
-/** sizes for > iPhone 14 Pro Max <= iPad Pro **/
+/** sizes for > iPhone 18 Pro Max <= iPad Pro **/
 @media screen and (max-width: 1024px) {
     .app {
         width: 100%;
@@ -90,8 +90,8 @@ input {
     }
 }
 
-/** sizes for <= iPhone 14 Pro Max **/
-@media screen and (max-width: 430px) {
+/** sizes for <= iPhone 18 Pro Max **/
+@media screen and (max-width: 440px) {
     .app {
         width: 100%;
         margin: 0 auto;
@@ -286,15 +286,15 @@ dialog {
     right: 1em;
 }
 
-/** sizes for > iPhone 14 Pro Max <= iPad Pro **/
+/** sizes for > iPhone 18 Pro Max <= iPad Pro **/
 @media screen and (max-width: 1024px) {
     #toast {
         width: 50%;
     }
 }
 
-/** sizes for <= iPhone 14 Pro Max **/
-@media screen and (max-width: 430px) {
+/** sizes for <= iPhone 18 Pro Max **/
+@media screen and (max-width: 440px) {
     #toast {
         width: calc(100% - 3em);
         bottom: 1em;

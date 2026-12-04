@@ -101,7 +101,7 @@ select {
     font-size: 2em;
 }
 
-/** sizes for > iPhone 14 Pro Max <= iPad Pro **/
+/** sizes for > iPhone 18 Pro Max <= iPad Pro **/
 @media screen and (max-width: 1024px) {
     p {
         font-size: 2em;
@@ -127,8 +127,8 @@ select {
     }
 }
 
-/** sizes for <= iPhone 14 Pro Max **/
-@media screen and (max-width: 430px) {
+/** sizes for <= iPhone 18 Pro Max **/
+@media screen and (max-width: 440px) {
     p {
         font-size: 1em;
         line-height: 1;
